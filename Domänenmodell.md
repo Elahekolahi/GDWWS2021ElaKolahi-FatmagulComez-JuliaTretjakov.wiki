@@ -1,1 +1,1 @@
-![](file:///Users/juliatretjakov/Downloads/domaenenmodell_1.pdf)
+![](https://ibb.co/xqW63KD)

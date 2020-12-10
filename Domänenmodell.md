@@ -1,0 +1,1 @@
+![](file:///Users/juliatretjakov/Downloads/domaenenmodell_1.pdf)
